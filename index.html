@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Queue Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Smart Queue Management System</h1>
+
+        <!-- Registration Form -->
+        <div class="form-box">
+            <input type="text" id="patientName" placeholder="Enter Patient Name">
+            <button onclick="addPatient()">Register</button>
+        </div>
+
+        <!-- Queue Status -->
+        <div class="status-box">
+            <h2>Current Queue</h2>
+            <ul id="queueList"></ul>
+
+            <p><strong>Now Serving:</strong> <span id="currentPatient">None</span></p>
+            <p><strong>Estimated Waiting Time:</strong> <span id="waitingTime">0</span> minutes</p>
+
+            <button onclick="servePatient()">Serve Next Patient</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
